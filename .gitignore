@@ -1,0 +1,12 @@
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.env
+backend/uploads/tools/*
+!backend/uploads/tools/.gitkeep
+backend/qrcodes/*
+!backend/qrcodes/.gitkeep
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env
